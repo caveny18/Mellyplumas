@@ -1,0 +1,35 @@
+MELLY PLUMAS — EDICIÓN HD
+
+CONTENIDO
+- index.html: web responsive con animaciones mejoradas.
+- assets/: logo original ampliado, fotos de aves, tres premios originales ampliados.
+
+CÓMO USAR
+1. Extrae el ZIP completo.
+2. Mantén index.html junto a la carpeta assets.
+3. Abre index.html en Chrome, Safari o Edge.
+
+IMÁGENES Y AUTENTICIDAD
+- El logotipo mantiene el diseño original compartido; se amplió con remuestreo de alta calidad y enfoque suave, sin redibujar sus letras.
+- Las tres escarapelas son las imágenes originales compartidas; se ampliaron sin modificar su texto ni diseño.
+- La foto principal es una imagen ilustrativa generada para representar la raza Brahma; no debe confundirse con un ejemplar premiado del criadero.
+- Las fotos de galería de aves y pollitos proceden de recortes de capturas del perfil compartido y se ampliaron/mejoraron; para máxima fidelidad, reemplazarlas por fotos originales de cámara.
+
+REDES Y CONTACTO
+TikTok: https://www.tiktok.com/@mellyplumas
+WhatsApp: +51 947 792 429
+
+LÍNEA DE TIEMPO
+La sección Historia contiene un relato ficticio de muestra con años inventados (2018, 2020, 2022 y 2024). Reemplazar esos hitos y textos con información confirmada por el criador antes de publicar. El hito 2026 menciona la exposición APCAO 2026 según la cinta compartida; el relato narrativo también es provisional.
+
+
+EDICIÓN REFINADA — ANIMACIÓN Y FLUIDEZ
+- Se corrigieron las rutas de imágenes para que todas apunten a archivos locales existentes.
+- Las imágenes se entregan optimizadas en formato WebP.
+- Se mejoraron las animaciones de aparición, navegación, botones, tarjetas y lightbox.
+- Se incorporó estado activo en la navegación y cierre del menú móvil al tocar fuera o elegir una sección.
+- Se optimizó la respuesta de scroll y se respetó prefers-reduced-motion.
+- Los reconocimientos se pueden ampliar con mouse, teclado o pantalla táctil.
+
+Para abrir: extraer la carpeta completa y abrir index.html. Mantener la carpeta assets junto al HTML.
+La historia con fechas 2018, 2020, 2022 y 2024 sigue siendo provisional y ficticia; reemplazarla antes de publicar.
